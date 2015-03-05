@@ -14,3 +14,5 @@ Hitta recensioner på skolan, se hur allt ser ut samt om dem serverar fisk på t
 
 Lärare som söker jobb:
 Vill kunna se status på antal lärare samt lediga platser.
+
+Det dem flesta har gemensamt 
