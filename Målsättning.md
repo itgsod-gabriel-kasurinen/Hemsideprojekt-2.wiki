@@ -1,0 +1,1 @@
+Jag vill göra en lättanvänd hemsida som kan passa för handikappade och dylikt. Jag vill att den ska vara snygg och ha en simpel men ändå snygg design.
