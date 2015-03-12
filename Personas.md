@@ -6,3 +6,6 @@ Har förlorat ett ben i en olycka, har en glödande passion för trappor. Vill s
 
 Harald T. 37 år:
 Letar efter grundskola för sin 16 åriga son som behöver gå om, en riktig lustigkurre på gränsen till bråkstake.
+
+Kalle D. 14 år:
+En elev som är hungrig.
